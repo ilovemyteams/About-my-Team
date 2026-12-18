@@ -65,7 +65,7 @@ export const membersData: MemberDataItemType[] = [
                 "career-coach.com.ua",
                 "balabushko.com",
             ],
-            pricePerHour: "24",
+            pricePerHour: "40",
             socialLinks: {
                 linkedin: "https://www.linkedin.com/in/susanna-salata/",
                 github: "https://github.com/Susanna-Salata",
@@ -726,7 +726,7 @@ export const membersData: MemberDataItemType[] = [
                 "theatermag.com.ua",
                 "baza-trainee.tech",
             ],
-            pricePerHour: "24",
+            pricePerHour: "40",
             socialLinks: {
                 linkedin: "https://www.linkedin.com/in/susanna-salata/",
                 github: "https://github.com/Susanna-Salata",
